@@ -1,0 +1,14 @@
+{
+  "model": "TF-IDF + Multinomial Naive Bayes",
+  "accuracy": 0.9419634074365533,
+  "precision": 0.9240506329113924,
+  "recall": 0.20165745856353592,
+  "f1_score": 0.3310657596371882,
+  "roc_auc": 0.8933553032705637,
+  "train_rows": 5082,
+  "test_rows": 5083,
+  "toxic_train_rows": 384,
+  "toxic_test_rows": 362,
+  "vectorizer": "TfidfVectorizer(max_features=50000, ngram_range=(1,2), min_df=2, sublinear_tf=True)",
+  "classifier": "MultinomialNB(alpha=0.5)"
+}
